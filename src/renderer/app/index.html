@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' app:; script-src 'self' app:; style-src 'self' 'unsafe-inline' app:; img-src 'self' data: blob: app:; media-src 'self' blob: mediastream:; font-src 'self' app:">
+  <title>Velora Remote</title>
+  <link rel="stylesheet" href="../styles/theme.css">
+  <link rel="stylesheet" href="../styles/app.css">
+</head>
+<body>
+  <div class="app">
+    <header class="titlebar">
+      <div class="brand">
+        <span class="brand-mark" id="brand-mark"></span>
+        <span>Velora</span><small>Remote</small>
+      </div>
+      <div class="spacer"></div>
+      <div class="alert-strip" id="alert-strip"></div>
+      <span class="chip status-pill" id="status-pill"><span class="dot"></span><span>Starting…</span></span>
+    </header>
+
+    <aside class="sidebar">
+      <div class="nav-label">Workspace</div>
+      <button class="nav-btn" data-nav="home"></button>
+      <button class="nav-btn" data-nav="sessions"></button>
+      <button class="nav-btn" data-nav="devices"></button>
+      <div class="nav-label">System</div>
+      <button class="nav-btn" data-nav="settings"></button>
+      <div class="grow"></div>
+      <div class="me-card" id="me-card"></div>
+    </aside>
+
+    <main class="content">
+      <section class="view" data-view="home"></section>
+      <section class="view full" data-view="sessions"></section>
+      <section class="view" data-view="devices"></section>
+      <section class="view" data-view="settings"></section>
+    </main>
+  </div>
+  <div id="toasts"></div>
+  <div id="modal-root"></div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

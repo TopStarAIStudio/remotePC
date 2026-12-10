@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' app:; script-src 'self' app:; style-src 'self' 'unsafe-inline' app:; font-src 'self' app:">
+  <title>Remote session active</title>
+  <link rel="stylesheet" href="../styles/theme.css">
+  <style>
+    html, body { background: transparent; }
+    .list { position: absolute; inset: 4px; display: flex; flex-direction: column; gap: 4px; }
+    .item { height: 48px; display: flex; align-items: center; gap: 10px; padding: 0 8px 0 14px; border-radius: 14px;
+      background: linear-gradient(120deg, rgba(60,18,40,.95), rgba(28,20,52,.95)); border: 1px solid rgba(244,63,94,.45);
+      box-shadow: 0 10px 30px -10px rgba(0,0,0,.8); -webkit-app-region: drag; animation: rise .35s var(--ease); }
+    .item button { -webkit-app-region: no-drag; }
+    .txt { flex: 1; min-width: 0; line-height: 1.2; }
+    .txt b { font-size: 13px; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .txt span { font-size: 11px; color: #f9a8d4; }
+    .mini { width: 30px; height: 30px; border-radius: 9px; border: 1px solid transparent; background: transparent; color: #e7e5f4; display: grid; place-items: center; cursor: pointer; }
+    .mini:hover { background: rgba(255,255,255,.08); }
+    .mini.off { color: #6f6b85; }
+    .end { height: 30px; padding: 0 12px; border-radius: 9px; border: none; background: #e11d48; color: #fff; font-weight: 650; cursor: pointer; font-size: 12px; display: inline-flex; gap: 6px; align-items: center; }
+    .end:hover { background: #f43f5e; }
+  </style>
+</head>
+<body>
+  <div class="list" id="list"></div>
+  <script type="module" src="./indicator.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+{
+  "name": "velora-remote",
+  "productName": "Velora Remote",
+  "version": "1.0.0",
+  "description": "Velora Remote - secure, fast remote desktop for Windows",
+  "author": "Velora",
+  "license": "MIT",
+  "main": "src/main/index.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "server": "node server/index.js",
+    "icons": "electron scripts/build-icons.js && node scripts/gen-icon-ico.js",
+    "gen:icons-js": "node scripts/gen-ui-icons.js",
+    "test": "node --test test/unit",
+    "test:e2e": "node --test --test-concurrency=1 test/e2e",
+    "dist": "electron-builder --win nsis --x64",
+    "test:all": "npm test && npm run test:e2e"
+  },
+  "dependencies": {
+    "koffi": "^3.5.0",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/sora": "^5.3.1",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "lucide-static": "^1.89.0",
+    "playwright": "^1.65.2",
+    "png-to-ico": "^3.0.2"
+  },
+  "allowScripts": {
+    "koffi@3.5.0": true,
+    "electron@45.7.0": true,
+    "electron-winstaller@5.4.0": true
+  },
+  "build": {
+    "appId": "com.velora.remote",
+    "productName": "Velora Remote",
+    "copyright": "Copyright (c) 2026 Velora",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "package.json",
+      "src/**/*",
+      "server/lib/**/*",
+      "server/index.js",
+      "build/icon.png",
+      "build/tray.png",
+      "build/tray-active.png",
+      "!**/*.map"
+    ],
+    "asarUnpack": [
+      "**/*.node"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "executableName": "Velora Remote",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Velora Remote",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "include": "build/installer.nsh",
+      "artifactName": "Velora-Remote-Setup-${version}.exe"
+    }
+  }
+}

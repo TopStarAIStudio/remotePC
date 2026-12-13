@@ -79,11 +79,13 @@ function registerIpc(ctx) {
     settings.set('security.unattended.enabled', true);
     host.tokens.map.clear();
     if (ctx.tray) ctx.tray.refresh();
+    windows.sendToMain('settings:changed', publicSettings());
     return publicSettings();
   });
   handle('settings:clear-password', () => {
     settings.set('security.unattended', { enabled: false, salt: null, key: null, trustedOnly: settings.get('security.unattended.trustedOnly') });
     if (ctx.tray) ctx.tray.refresh();
+    windows.sendToMain('settings:changed', publicSettings());
     return publicSettings();
   });
 

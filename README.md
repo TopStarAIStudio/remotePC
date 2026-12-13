@@ -13,6 +13,10 @@ A remote desktop app for Windows, built for people who care how their tools look
 ![WebRTC](https://img.shields.io/badge/WebRTC-DTLS--SRTP-2ea8ff?style=for-the-badge&logo=webrtc&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-25%20passing-34d399?style=for-the-badge)
 
+<br><br>
+
+<img src="docs/screenshots/home.png" alt="Velora Remote home screen" width="900">
+
 </div>
 
 ---
@@ -25,6 +29,29 @@ Most remote desktop tools feel like they were designed in 2005. Velora brings a 
 - 🗂️ **Juggle many desks at once** in tabs, or watch them all side by side in a live grid
 - 🛡️ **Stay in charge**: nobody gets in without your say-so, and you always know who's connected
 - ⚡ **Zero setup on your local network**: install on two PCs and they find each other
+
+---
+
+## 📸 A look inside
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="docs/screenshots/host-incoming.png" alt="Incoming session on the host"><br><sub><b>You're always in control</b>: see who's connected and change permissions with one click</sub></td>
+<td width="50%" align="center"><img src="docs/screenshots/waiting-for-approval.png" alt="Waiting for approval"><br><sub><b>Polite by default</b>: every connection waits for the owner's approval</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/devices.png" alt="Address book"><br><sub><b>Address book</b>: favorites, online status, and trusted devices</sub></td>
+<td align="center"><img src="docs/screenshots/history.png" alt="Connection history"><br><sub><b>History</b>: every incoming and outgoing session, with how long it lasted</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/settings.png" alt="Settings"><br><sub><b>Settings</b>: startup, tray, notifications, security, and network</sub></td>
+<td align="center"><img src="docs/screenshots/sessions-empty.png" alt="Sessions"><br><sub><b>Sessions</b>: open several desks and switch between tabs or a live grid</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/approval-prompt.png" alt="Approval prompt" width="300"><br><sub><b>Approval prompt</b>: the owner chooses exactly what to allow</sub></td>
+<td align="center" valign="middle"><img src="docs/screenshots/session-banner.png" alt="Session banner"><br><sub><b>Always-visible banner</b>: shown for as long as someone is connected; only <i>Disconnect</i> removes it</sub></td>
+</tr>
+</table>
 
 ---
 
